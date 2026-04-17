@@ -1,0 +1,7 @@
+*/.env
+*requirements_clipcount.txt
+*requirements_florence2.txt
+*requirements_gdinoclip.txt
+*florence2_inference.ipynb
+*inference_gdino_clip.ipynb
+*clipcount_inference.ipynb
